@@ -1,0 +1,101 @@
+body {
+    background-color: #ffffff;
+}
+.left-block-head {
+    color: #6b73ff;
+}
+.left-block-main {
+    color: #353535;
+}
+.left-block-basement {
+    color: #353535;
+}
+
+
+.left-block-buttons-download {
+    background-color: #6b73ff !important;
+    color: #ffffff !important;
+}
+.left-block-buttons-download:hover {
+    background-color: #2934ff !important;
+    color: #fff !important;
+}
+
+
+.app-bar {
+    border-bottom: 1px solid #2934ff;
+}
+a {
+    color: #6b73ff;
+}
+a:hover {
+    color: #2934ff;
+}
+.autorization div a {
+    color: #ffffff !important;
+    background-color: #6b73ff !important;
+}
+.autorization div a:hover {
+    background-color: #2934ff !important;
+}
+
+.change-theme[data-theme="dark"] {
+    display: block;
+}
+.change-theme[data-theme="light"] {
+    display: none;
+}
+
+.theme {
+    background: #d6d6d6;
+}
+
+
+
+
+
+
+.logo {
+    color: #ffffff;
+}
+.card {
+    background-color: #fff !important;
+}
+.input {
+    color: #1d1c24;
+    background-color: #fff;
+    border: 2px solid #1d1c24;
+}
+.card-main-btn {
+    background-color: #6b73ff !important;
+    color: #ffffff !important;
+}
+.card-main-btn:hover {
+    color: #fff !important;
+    background-color: #2934ff !important;
+}
+.none-account {
+    color: gray;
+}
+.pizda div a {
+    color: #6b73ff !important;
+    transition: all .25s ease-in-out !important;
+}
+.pizda div a:hover {
+    color: #3741ff !important;
+}
+.penis {
+    color: #000;
+}
+.penis>a {
+    color: #6b73ff;
+}
+.penis>a:hover {
+    color: #3741ff;
+}
+.penis-penis {
+    color: #6b73ff;
+}
+.penis-penis>a:hover {
+    color: #3741ff;
+}

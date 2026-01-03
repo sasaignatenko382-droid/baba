@@ -1,0 +1,9 @@
+.change-theme[data-theme="close"] {
+    display: none !important;
+}
+.change-theme[data-theme="open"] {
+    display: block !important;
+}
+.app-sidebar {
+    transform: translateX(-100%);
+}

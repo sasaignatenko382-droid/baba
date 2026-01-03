@@ -1,0 +1,78 @@
+a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.bar-top {
+    width: 92%;
+    padding: .5% 4%;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+    flex-basis: 3%;
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    z-index: 1;
+}
+.dropdown-content a {
+    display: block;
+    position: relative;
+    width: 110%;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 15px;
+    transition: all .25s ease-in-out;
+    right: 25%;
+}
+.drop p {
+    color: #ffffff;
+    font-size: 17px;
+}
+.dropdown-content a:hover {background-color: #6b73ff;}
+.dropdown:hover .dropdown-content {display: block;}
+
+.bar-top>div>p {
+    color: #ffffff;
+}
+
+.logo {
+    flex-basis: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo a {
+    transition: all .25s ease-in-out;
+}
+.logo a:hover {
+   color: #6b73ff;
+}
+
+.bar-top-right {
+    flex-basis: 80%;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+}
+
+.role {
+    display: flex;
+    flex-basis: 96%;
+    justify-content: right;
+    align-items: center;
+    margin-right: 1%;
+    font-size: 17px;
+}
+.role p {
+    color: #ffffff;
+    background-color: #6b73ff;
+    padding: 0 .25%;
+    border-radius: 5px;
+}

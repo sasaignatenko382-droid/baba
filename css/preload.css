@@ -1,0 +1,90 @@
+.app_body {
+  visibility: hidden;
+  opacity: 0;
+  overflow-x: hidden !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+}
+.preloader {
+  position: fixed;
+  right: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  color: #fff;
+  z-index: 1000;
+  background-color: #1D1C24;
+  transition: all .5 ease-in-out;;
+}
+.preloader__loader {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.preloader__percents {
+  font-size: 25px;
+  font-weight: bold;
+}
+.preloader__hide {
+  opacity: 0;
+  visibility: hidden;
+  z-index: -10;
+}
+.body__visible {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+@keyframes ldio-10hd2q2do6x {
+  0% { transform: translate(-50%,-50%) rotate(0deg); }
+  100% { transform: translate(-50%,-50%) rotate(360deg); }
+}
+.ldio-10hd2q2do6x div {
+  position: absolute;
+  width: 45px;
+  height: 45px;
+  border: 5px solid #6b73ff;
+  border-top-color: transparent;
+  border-radius: 50%;
+}
+.ldio-10hd2q2do6x div {
+  animation: ldio-10hd2q2do6x 2s linear infinite;
+  top: 100px;
+  left: 100px
+}
+.loadingio-spinner-rolling-44xscui5koa {
+  width: 200px;
+  height: 200px;
+  display: inline-block;
+  overflow: hidden;
+  /*background: #1d1c24;*/
+}
+.ldio-10hd2q2do6x {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform: translateZ(0) scale(1);
+  backface-visibility: hidden;
+  transform-origin: 0 0;
+}
+.ldio-10hd2q2do6x div { box-sizing: content-box; }
+
+@media screen and (-webkit-min-device-pixel-ratio:0){
+  .form__input {
+    width: 90%;
+  }
+  .app-nav-logo>a {
+    font-size: 15px;
+  }
+  .app-nav-logo>span {
+    font-size: 12px;
+  }
+}
+
+.modal-telegram_link {
+  background-color: rgba(0, 0, 0, 0.8);
+}
